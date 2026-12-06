@@ -41,7 +41,7 @@ interests:
 
  
 organizations:
-- name: 国科大杭州高等研究院
+- name: 国科大杭州高等研究院个人主页
   url: https://people.ucas.edu.cn/~jialinli
   
 role: | 
