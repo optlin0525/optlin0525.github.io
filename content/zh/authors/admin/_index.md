@@ -42,7 +42,7 @@ interests:
  
 organizations:
 - name: 国科大杭州高等研究院
-  url: http://hias.ucas.ac.cn/
+  url: https://people.ucas.edu.cn/~jialinli
   
 role: | 
   特聘副研究员 <br>  <br> <span style="font-size: 0.8em;">胡伟达教授工作室团队</span>  <br>  <br> 
@@ -99,4 +99,4 @@ title:
 
 2023年**博士**毕业于**浙江大学光学工程专业**并获优秀毕业生，随后在国科大杭州高等研究院从事博士后研究，出站评为优秀，留杭高院至今，在胡伟达教授工作室团队。专注于微电子与光电子前沿领域，长期致力于新型高灵敏智能光电探测器机理、芯片及应用研究，相关论文以第一/通讯作者发表在Nature Communications、ACS Nano及Advanced Science等高水平期刊上，相关成果被 Science Advances、Physical Review Letters 等多个国际知名期刊广泛引用。
 
-作为负责人主持了国自然面上项目、国自然青年基金（C类）项目、浙江省博士后择优资助项目、杭州市自然科学基金青年项目及杭高院自主部署项目青苗计划等科研项目。曾获中国光学工程学会二维材料成果展优秀成果奖、杭高院优秀德育导师及“学生最喜爱的德育导师”等荣誉，担任了先进应用物理国际会议技术委员会成员、Information & Functional Materials期刊青年编委，长期为Infrared Physics & Technology、ACS系列等国际SCI期刊审稿，多次受邀在国际会议上做邀请报告。
+作为负责人主持了国自然面上项目、国自然青年基金（C类）项目、浙江省博士后择优资助项目、杭州市自然科学基金青年项目及杭高院自主部署项目青苗计划等科研项目。曾获中国光学工程学会二维材料成果展优秀成果奖、杭高院优秀德育导师及“学生最喜爱的德育导师”等荣誉，担任了先进应用物理国际会议技术委员会成员、Information & Functional Materials、The Innovation Materials期刊青年编委，长期为Infrared Physics & Technology、ACS系列等国际SCI期刊审稿，多次受邀在国际会议上做邀请报告。
