@@ -5,9 +5,15 @@ education:
   courses:
   - course: 国科大杭州高等研究院 副研究员
     institution:   胡伟达教授工作室团队
-    year: 2025 至今   
+    year: 2027 至今   
     img: 
-    details: 
+    details:
+    
+  - course: 国科大杭州高等研究院 助理研究员（特聘副研究员）
+    institution:   胡伟达教授工作室团队
+    year: 2025 - 2026   
+    img: 
+    details:
     
   - course: 国科大杭州高等研究院 博士后
     institution: 胡伟达教授工作室团队
